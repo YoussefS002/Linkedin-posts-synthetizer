@@ -1,0 +1,5 @@
+.env.local
+.python-version
+*__pycache__
+pkg.egg-info
+pkg/data/*.json
