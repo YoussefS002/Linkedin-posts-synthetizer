@@ -2,4 +2,4 @@
 .python-version
 *__pycache__
 pkg.egg-info
-pkg/data/*.json
+pkg/data/linkedin_posts
