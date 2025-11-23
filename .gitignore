@@ -3,3 +3,4 @@
 *__pycache__
 pkg.egg-info
 pkg/data/linkedin_posts
+data/sample-lancedb
